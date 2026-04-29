@@ -369,5 +369,5 @@ vite.config.ts.timestamp-*
 .vite/
 
 # === Personal / Workspace Overrides ===
-.vscode
 .obsidian
+.vscode
